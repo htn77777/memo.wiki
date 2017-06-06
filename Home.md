@@ -1,6 +1,6 @@
 * 旭硝子
     * 単純合わせ
-        * ×ラミシャット35 T-3 FL4+FL4
+        * ×ラミシャット35 T-3 FL4+FL4 ※250Hz(≒27) 500Hz(≒34)
           https://www.asahiglassplaza.net/products/mainglass/%E3%83%A9%E3%83%9F%E3%82%B7%E3%83%A3%E3%83%83%E3%83%88-2/
         * ×マイミュート
           https://www.asahiglassplaza.net/products/mainglass/%E3%83%9E%E3%82%A4%E3%83%9F%E3%83%A5%E3%83%BC%E3%83%88-2/
@@ -29,6 +29,11 @@
 
     * 複層
         * ○ペアレックスソネスネオ T-3 FL6+G6+FL8 ※250Hz(≒30) 500Hz(≒36) ※合わせではない
+          http://www.cg-glass.jp/products/search/09.html
+
+* YKK
+    * 複層
+        * ○防音合わせ複層ガラス（防音タイプ） FL3+FL3+A+FL4 ※250Hz(≒21) 500Hz(≒32)
           http://www.cg-glass.jp/products/search/09.html
 
 * その他
