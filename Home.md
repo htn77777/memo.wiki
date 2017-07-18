@@ -34,7 +34,7 @@
 * YKK
     * 複層
         * ○防音合わせ複層ガラス（防音タイプ） FL3+FL3+A+FL4 ※250Hz(≒21) 500Hz(≒32)
-          http://www.cg-glass.jp/products/search/09.html
+          http://www.ykkap.co.jp/products/window/glass/security/#glass
 
 * その他
     * スマイルペアDXサイレント（スマイルペアDX＋ラミシャット）
